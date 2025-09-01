@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 6</title>
+  </head>
+  <body>
+    <h1>Edades de usuarios</h1>
+    <script>
+      /*Realizar programa con la introducción de la edad por parte del
+        usuario. NO PERMITIR EDADES MENORES QUE 1 AÑO NI MAYORES QUE 120 años. La computadora indica
+        que: "Sí tiene permiso de acceso" si la edad es mayor que 18 años.*/
+      let edad;
+
+      do {
+        edad = prompt("Ingrese su edad (entre 1 y 120): ", 0);
+        edad = parseInt(edad);
+      } while (edad < 1 || edad > 120);
+
+      if (edad > 18) {
+        document.write(
+          `<h2>Sí tiene permiso de acceso, su edad es mayor a 18</h2>`
+        );
+      } else if (edad <= 18) {
+        document.write(
+          `<h2>No tiene permiso de acceso, su edad es menor o igual a 18</h2>`
+        );
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 9</title>
+  </head>
+  <body>
+    <h1>Resultado 10% de un número</h1>
+    <form id="formCalcular">
+      <label>Ingrese un número:</label>
+      <input
+        type="number"
+        id="inputNum"
+        name="inputNum"
+        placeholder="ejemplo 10, 20..."
+        required
+      />
+      <button type="submit">Calcular</button>
+    </form>
+
+    <h2 id="resultado"></h2>
+    <script>
+      /*Realizar programa en el cual el usuario introduce un valor en un FORM y por pantalla sale
+        como resultado su 10%.*/
+      document
+        .getElementById("formCalcular")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const num = parseFloat(document.getElementById("inputNum").value);
+
+          const resultado = num * 0.1;
+
+          const resultadoText = document.getElementById("resultado");
+
+          resultadoText.innerHTML = `
+                <strong>Resultado:</strong><br>
+                El 10% de ${num} es: <strong>${resultado.toFixed(2)}</strong>
+            `;
+        });
+    </script>
+  </body>
+</html>

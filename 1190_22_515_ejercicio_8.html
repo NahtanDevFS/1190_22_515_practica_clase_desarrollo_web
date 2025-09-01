@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 8</title>
+  </head>
+  <body>
+    <script>
+      function suma(num1, num2) {
+        return num1 + num2;
+      }
+    </script>
+    <h1>Edades de usuarios</h1>
+    <script>
+      /*Realizar un programa con una función: Esta función muestra en pantalla la suma de
+        dos números introducidos por el usuario en otra parte del código.*/
+      let resultado;
+      let num1;
+      let num2;
+
+      num1 = prompt("Ingrese el primer número a sumar: ", 0);
+      num1 = parseInt(num1);
+
+      num2 = prompt("Ingrese el segundo número a sumar: ", 0);
+      num2 = parseInt(num2);
+
+      resultado = suma(num1, num2);
+
+      document.write(`<h2>El resultado es ${parseInt(resultado)}</h2>`);
+    </script>
+  </body>
+</html>

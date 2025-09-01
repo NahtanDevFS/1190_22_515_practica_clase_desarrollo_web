@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 2</title>
+  </head>
+  <body>
+    <script>
+      /*Realizar programa donde el usuario introduce 2 números y el ordenador responde
+        sacando por pantalla la resta de ambos números y también su multiplicación.*/
+      let valor1, valor2, numero1, numero2, result;
+      valor1 = window.prompt("Introduce primer número: ", "0");
+      valor2 = window.prompt("Introduce segundo número: ", "0");
+      numero1 = parseInt(valor1);
+      numero2 = parseInt(valor2);
+      result = numero1 - numero2;
+
+      document.write(`<br/> <br/> La resta es ${result} `);
+
+      result = numero1 * numero2;
+
+      document.write(`<br/> <br/> La multiplicación es ${result} `);
+    </script>
+  </body>
+</html>

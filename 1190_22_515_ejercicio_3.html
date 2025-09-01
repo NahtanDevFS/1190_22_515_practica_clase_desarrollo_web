@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 3</title>
+  </head>
+  <body>
+    <h1>Bucle de números</h1>
+    <div id="resultados"></div>
+    <script>
+      /*Realizar programa donde el usuario introduce números y la computadora responde
+        sacando por pantalla los mismos números hasta que el introducido es el número 7.*/
+      let valor1, numero1;
+      const resultadosDiv = document.getElementById("resultados");
+
+      do {
+        valor1 = window.prompt(
+          "Introduce un número (el bucle acabará al introducir 7)",
+          "0"
+        );
+        numero1 = parseInt(valor1);
+
+        resultadosDiv.innerHTML += `<p>Número introducido: ${numero1}</p>`;
+      } while (numero1 != 7);
+    </script>
+  </body>
+</html>

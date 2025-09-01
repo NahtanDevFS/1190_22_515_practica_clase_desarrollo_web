@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 11</title>
+  </head>
+  <body>
+    <h1>Tabla de multiplicación</h1>
+    <form id="FormTablaMultiplicar">
+      <label for="numeroBase">Número base (a multiplicar):</label>
+      <input type="number" id="numeroBase" min="1" max="10" required />
+
+      <label for="numeroLimite"
+        >Límite de multiplicación (hasta qué número multiplicar):</label
+      >
+      <input type="number" id="numeroLimite" min="1" max="10" required />
+
+      <button type="submit">Generar tabla</button>
+    </form>
+
+    <h2>Resultado:</h2>
+    <div id="tablaMultiplicacion"></div>
+
+    <h2 id="resultado"></h2>
+    <script>
+      /*Realizar una página web, con programación en ES6, con al menos una función. En esta web se pide al
+        usuario 2 números del 1 al 10. Una vez introducidos los números, el ordenador muestra una tabla
+        (HTML) que contiene la tabla de multiplicar del número 1 hasta el número2.*/
+      const generarTablaMultiplicar = (base, limit) => {
+        const tableContainer = document.getElementById("tablaMultiplicacion");
+        tableContainer.innerHTML = "";
+
+        for (let i = 1; i <= limit; i++) {
+          const result = base * i;
+          const operation = `${base} × ${i} = ${result}`;
+
+          const operationElement = document.createElement("p");
+          operationElement.textContent = operation;
+
+          tableContainer.appendChild(operationElement);
+        }
+      };
+
+      document
+        .getElementById("FormTablaMultiplicar")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const base = parseInt(document.getElementById("numeroBase").value);
+          const limite = parseInt(
+            document.getElementById("numeroLimite").value
+          );
+
+          if (base < 1 || base > 10 || limite < 1 || limite > 10) {
+            alert("Por favor, ingresa números válidos entre 1 y 10");
+            return;
+          }
+
+          generarTablaMultiplicar(base, limite);
+        });
+    </script>
+  </body>
+</html>

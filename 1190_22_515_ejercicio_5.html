@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 5</title>
+  </head>
+  <body>
+    <h1>Tienda de autos</h1>
+    <script>
+      /*Realizar un programa para una tienda de coches: Si el coche a la venta es un ford
+        fiesta, el descuento es de un 5%. Si el coche a la venta es un ford focus, el descuento es del 10%. El usuario
+        introduce el artículo (o su código) y el programa saca el descuento correspondiente por pantalla.*/
+      let marca;
+      let modelo;
+      let descuento;
+
+      marca = prompt("Ingrese la marca del vehículo (en minúsculas): ", 0);
+      modelo = prompt("Ingrese el modelo del vehículo (en minúsculas): ", 0);
+
+      if (marca == "ford" && modelo == "fiesta") {
+        descuento = 5;
+      } else if (marca == "ford" && modelo == "focus") {
+        descuento = 10;
+      } else {
+        descuento = 0;
+      }
+
+      document.write(`<h2>Su descuento es de un ${descuento}% </h2>`);
+    </script>
+  </body>
+</html>

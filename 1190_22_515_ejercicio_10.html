@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 10</title>
+  </head>
+  <body>
+    <h1>conversión de celsius a fahrenheit</h1>
+    <form id="formConversion">
+      <label>Ingrese una temperatura en celsius:</label>
+      <input
+        type="number"
+        id="inputCelsius"
+        name="inputCelsius"
+        placeholder="ejemplo 10, 20..."
+        required
+      />
+      <button type="submit">Convertir</button>
+    </form>
+
+    <h2 id="resultado"></h2>
+    <script>
+      /*Realizar programa con introducción de datos por formulario:
+        Introducimos un número oC y el programa contesta en oF (conversión Celsius- Fahrenheit )*/
+      document
+        .getElementById("formConversion")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const celsius = parseFloat(
+            document.getElementById("inputCelsius").value
+          );
+
+          const fahrenheit = (celsius * 9) / 5 + 32;
+
+          const resultadoText = document.getElementById("resultado");
+
+          resultadoText.innerHTML = `
+                <strong>Resultado:</strong><br>
+                La temperatura de ${celsius} C equivale a ${fahrenheit.toFixed(
+            2
+          )} F</strong>
+            `;
+        });
+    </script>
+  </body>
+</html>

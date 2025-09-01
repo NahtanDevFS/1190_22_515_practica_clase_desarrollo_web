@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 7</title>
+  </head>
+  <body>
+    <h1>Edades de usuarios</h1>
+    <script>
+      /*Realizar ALGORITMO ESTRUCTURADO para una agencia de viajes.
+        Si el usuario introduce como origen la ciudad de Palma y como destino Barcelona, el descuento se establece
+        en el 5%. Con el mismo origen, si el destino es Madrid el descuento es del 10% y si el destino es Valencia, el
+        descuento es del 15%.*/
+      let origen;
+      let destino;
+      let descuento;
+
+      origen = prompt("Ingrese la ciudad de origen (en minúsculas): ", 0);
+      destino = prompt("Ingrese la ciudad de destino (en minúsculas): ", 0);
+      if (origen === "palma") {
+        if (destino === "barcelona") {
+          descuento = 5;
+        } else if (destino === "madrid") {
+          descuento = 10;
+        } else if (destino === "valencia") {
+          descuento = 15;
+        } else {
+          descuento = 0;
+        }
+      } else {
+        descuento = 0;
+      }
+
+      document.write(
+        `<h2>Su descuento es de un ${descuento}%  de ${origen} a ${destino}</h2>`
+      );
+    </script>
+  </body>
+</html>

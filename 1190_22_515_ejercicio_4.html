@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1190-22-515 Ejercicio 4</title>
+  </head>
+  <body>
+    <h1>Nota media de alumnos</h1>
+    <script>
+      /*Programa que lee tres notas de un alumno, calcula la media e indica si está
+        suspendido o aprobado (nota media mayor o igual a 5)*/
+      let nota1, nota2, nota3, inpu1, input2, input3, mediaNota, resultado;
+      input1 = window.prompt("Primera nota", "0");
+      nota1 = parseInt(input1);
+
+      input2 = window.prompt("Segunda nota", "0");
+      nota2 = parseInt(input2);
+
+      input3 = window.prompt("Tercera nota", "0");
+      nota3 = parseInt(input3);
+
+      media = (nota1 + nota2 + nota3) / 3;
+      if (media > 5) {
+        resultado = " Aprobado";
+      } else {
+        resultado = " Suspendido";
+      }
+      document.write(
+        `<h3>El resultado es ${resultado} y el promedio es ${media} </h3>`
+      );
+    </script>
+  </body>
+</html>
